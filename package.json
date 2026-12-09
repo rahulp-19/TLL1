@@ -1,0 +1,28 @@
+{
+  "name": "the-last-light",
+  "version": "0.1.0",
+  "description": "THE LAST LIGHT - 3D Open-World Fantasy Action-Adventure RPG with real-time ASCII visual direction",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "keywords": [
+    "threejs",
+    "rpg",
+    "open-world",
+    "ascii",
+    "webgl",
+    "android",
+    "capacitor"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

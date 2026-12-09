@@ -1,0 +1,14 @@
+{
+  "appId": "com.thelastlight.rpg",
+  "appName": "THE LAST LIGHT",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#030405",
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
